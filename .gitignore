@@ -1,5 +1,9 @@
+# Basics
 .DS_Store
+**/.DS_Store
 *.log
+
+# Block video files
 assets/medias/videos/movie-scenes/*.mp4
 assets/medias/videos/movie-scenes/*.mov
 assets/medias/videos/movie-scenes/*.m4v
